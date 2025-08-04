@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Custom DatePicker Styles */
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+.react-datepicker__input-container input {
+  font-family: 'Poppins', sans-serif;
+}
+
+.react-datepicker {
+  border: none;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+}
+
+.react-datepicker__header {
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  border-radius: 16px 16px 0 0;
+  border-bottom: none;
+}
+
+.react-datepicker__current-month,
+.react-datepicker__day-name {
+  color: white;
+  font-weight: 600;
+}
+
+.react-datepicker__day--selected {
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  border-radius: 8px;
+}
+
+.react-datepicker__day:hover {
+  background: rgba(139, 92, 246, 0.1);
+  border-radius: 8px;
+}
